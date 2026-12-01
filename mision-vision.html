@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instituto Tecnológico de Tuxtepec - Inicio</title>
+    
+    <!-- CSS y Fuentes -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======================================================= -->
+    <!--                       ENCABEZADO                        -->
+    <!-- ======================================================= -->
+    <header>
+        
+        <!-- --- NIVEL 1: GOBIERNO DE MÉXICO--- -->
+        <div class="bg-gobierno py-3">
+            <div class="container-fluid px-md-5 d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center">
+                    <!-- Logo Gobierno de México -->
+                    <img src="img/logo_gob_mx.png" alt="Gobierno de México" style="height: 60px;">
+                </div>
+                <div class="enlaces-gob text-white small fw-bold d-none d-sm-block"> 
+                    <a href="#" class="text-white text-decoration-none me-3">Trámites</a>
+                    <a href="#" class="text-white text-decoration-none">Gobierno</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- --- NIVEL 2: INSTITUCIONAL Y ACCESOS --- -->
+        <div class="bg-white py-3">
+            <div class="container-fluid px-md-5">
+                <div class="row align-items-center">
+                    
+                    <!-- Columna Izquierda: Logotipos -->
+                    <div class="col-md-6 d-flex align-items-center mb-3 mb-md-0">
+                        <img src="img/educacion.png" alt="SEP" style="height: 50px;" class="me-3">
+                        <img src="img/tecnm.jpg" alt="TecNM" style="height: 90px;">
+                    </div>
+
+                    <!-- Columna Derecha: Iconos, Búsqueda y Accesos Rápidos -->
+                    <div class="col-md-6 d-flex flex-column align-items-md-end">
+                        
+                        <!-- Iconos de Servicios, Idiomas y Accesibilidad visual -->
+                        <div class="d-flex align-items-center mb-2">
+                            <!-- Servicios -->
+                            <a href="#" class="d-inline-flex justify-content-center align-items-center bg-primary text-white rounded-circle text-decoration-none me-1" style="width: 35px; height: 35px;">
+                                <i class="fa-solid fa-users fs-6"></i>
+                            </a>
+                            <a href="#" class="d-inline-flex justify-content-center align-items-center bg-primary text-white rounded-circle text-decoration-none me-1" style="width: 35px; height: 35px;">
+                                <i class="fa-solid fa-envelope fs-6"></i>
+                            </a>
+                            <a href="#" class="d-inline-flex justify-content-center align-items-center bg-primary text-white rounded-circle text-decoration-none me-3" style="width: 35px; height: 35px;">
+                                <i class="fa-regular fa-calendar-days fs-6"></i>
+                            </a>
+                            
+                            <!-- Banderas -->
+                            <a href="#" class="me-1"><img src="img/china-icono.png" alt="China" style="width: 35px; border-radius: 50%;"></a>
+                            <a href="#" class="me-1"><img src="img/usa-icono.png" alt="USA" style="width: 35px; border-radius: 50%;"></a>
+                            <a href="#" class="me-1"><img src="img/francia-icono.png" alt="Francia" style="width: 35px; border-radius: 50%;"></a>
+                            <a href="#" class="me-3"><img src="img/mexico-icono.png" alt="Mexico" style="width: 35px; border-radius: 50%;"></a>
+                            
+                            <!-- Accesibilidad -->
+                            <a href="#" class="d-inline-flex justify-content-center align-items-center bg-primary text-white rounded-circle text-decoration-none me-2" style="width: 35px; height: 35px;">
+                                <i class="fa-solid fa-eye-slash fs-6"></i>
+                            </a>
+                            <a href="#" class="me-2 text-primary text-decoration-none"><i class="fa-solid fa-circle-half-stroke fs-5"></i></a>
+                            <span class="fs-6 fw-bold text-primary">A+ A- A</span>
+                        </div>
+
+                       <!-- Barra de Búsqueda y Enlaces de texto -->
+                        <div class="d-flex flex-wrap align-items-center justify-content-end small w-100 mt-2">
+                            <!-- Buscador -->
+                            <input type="text" class="form-control form-control-sm me-3 mb-1" placeholder="Buscar" style="width: 150px;">
+                            
+                            <!-- Menús Desplegables -->
+                            <div class="dropdown me-3 mb-1">
+                                <a class="text-dark text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Alumnos</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Servicio Social</a></li>
+                                    <li><a class="dropdown-item" href="#">Titulación</a></li>
+                                    <li><a class="dropdown-item" href="#">Titulo y Cédula</a></li>
+                                    <li><a class="dropdown-item" href="#">Seguro a Estudiantes</a></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="dropdown me-3 mb-1">
+                                <a class="text-dark text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Académicos</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Calendario de Actividades Ene-Jun2026</a></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="dropdown me-3 mb-1">
+                                <a class="text-dark text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Egresados</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Egresados y Empleadores MCA</a></li>
+                                </ul>
+                            </div>
+                            
+                            <div class="dropdown me-3 mb-1">
+                                <a class="text-dark text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Protección de Datos Personales</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Aviso de Privacidad</a></li>
+                                    <li><a class="dropdown-item" href="#">Infografia</a></li>
+                                </ul>
+                            </div>
+                            
+                            <a href="#" class="text-dark text-decoration-none mb-1">Transparencia TecNM</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- --- NIVEL 3: NAVEGACIÓN PRINCIPAL (Franja Azul) --- -->
+        <nav class="navbar navbar-expand-lg nav-principal py-0">
+            <div class="container-fluid px-md-5">
+                <button class="navbar-toggler my-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav w-100 justify-content-center small fw-semibold">
+                        <li class="nav-item"><a class="nav-link text-white" href="index.html"><i class="fa-solid fa-house"></i></a></li>
+                        
+                        <!-- Dropdown Conócenos -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Conócenos</a>
+                            <ul class="dropdown-menu bg-primary border-0 shadow">
+                                <li><a class="dropdown-item text-white" href="mision-vision.html">Misión y Visión</a></li>
+                                <li><a class="dropdown-item text-white" href="historia.html">Nuestra Historia</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Organigrama</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Encuentro Regional de Escoltas y Bandas</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Repositorio</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Bienestar Psicosocial</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Preguntas Frecuentes</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item"><a class="nav-link text-white" href="#">Admisión</a></li>
+                        
+                        <!-- Dropdown Carreras -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Carreras</a>
+                            <ul class="dropdown-menu bg-primary border-0 shadow">
+                                <li><a class="dropdown-item text-white" href="#">Licenciaturas</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Especialidades</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Maestría en Administración</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Maestría en C. en Alimentos</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Maestría en Economía Social y Solidaria</a></li>
+                            </ul>
+                        </li>
+                        
+                        <!-- Dropdown Investigación -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Investigación</a>
+                            <ul class="dropdown-menu bg-primary border-0 shadow">
+                                <li><a class="dropdown-item text-white" href="#">Publicaciones</a></li>
+                            </ul>
+                        </li>
+                        
+                        <!-- Dropdown SGC -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">SGC</a>
+                            <ul class="dropdown-menu bg-primary border-0 shadow">
+                                <li><a class="dropdown-item text-white" href="#">Presentacion SGC</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Quejas ▸</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Buzon de Quejas</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Tutorial Buzon de Quejas</a></li>
+                            </ul>
+                        </li>
+                        
+                        <!-- Dropdown Reglamentos -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Reglamentos</a>
+                            <ul class="dropdown-menu bg-primary border-0 shadow">
+                                <li><a class="dropdown-item text-white" href="#">Laboratorio de Cómputo</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Lineamientos Académico-Administrativos</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Reglamento de Estudiantes del TecNM</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Manual de Organización</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Protocolo Lenguaje Sexista</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Coleccion de Manuales Administrativos</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li class="nav-item"><a class="nav-link text-white" href="#">E-Mail</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#">Moodle</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#">E-Libro</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#">Certificación</a></li>
+                        <li class="nav-item"><a class="nav-link text-white" href="#">Pago En Línea</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- ======================================================= -->
+    <!--           CONTENIDO PRINCIPAL: MISIÓN Y VISIÓN          -->
+    <!-- ======================================================= -->
+    <main class="mb-5 pb-5">
+        
+        <!-- Título de la Página -->
+        <div class="container text-center mt-5 mb-4">
+            <h2 class="fw-bold text-secondary" style="color: #4a5568 !important;">MISIÓN Y VISIÓN</h2>
+        </div>
+
+        <!-- Imagen Destacada -->
+        <div class="container d-flex justify-content-center mb-5">
+            <img src="img/piramide.jpg" alt="Soy orgullosamente del Tec" class="img-fluid shadow-sm" style="max-width: 800px; width: 100%;">
+        </div>
+
+        <!-- Tabla de Misión y Visión -->
+        <div class="container mb-5">
+            <div class="shadow-lg rounded-4 overflow-hidden border-0">
+                <table class="table table-borderless text-center align-middle mb-0 bg-white">
+                    
+                    <!-- Encabezado  -->
+                    <thead class="bg-primary text-white">
+                        <tr>
+                            <th scope="col" class="py-4 fs-5 fw-bold w-50 bg-primary text-white" style="letter-spacing: 2px;">MISIÓN</th>
+                            <th scope="col" class="py-4 fs-5 fw-bold w-50 bg-primary text-white" style="border-left: 1px solid rgba(255,255,255,0.2); letter-spacing: 2px;">VISIÓN</th>
+                        </tr>
+                    </thead>
+                    
+                    <tbody>
+                        <tr>
+                            <td class="p-5 text-secondary fs-6 lh-lg border-end">
+                                Formar profesionistas de nivel superior, participativos, creativos y emprendedores, con principios y valores, a través de una educación de calidad basada en competencias, comprometidos en brindar servicios con un alto nivel de desempeño, para contribuir al desarrollo integral de la sociedad.
+                            </td>
+                            <td class="p-5 text-secondary fs-6 lh-lg">
+                                Ser una institución de educación superior de excelencia con valores, basada en el liderazgo educativo de alta calidad, que contribuya al desarrollo sostenido, sustentable y equitativo de la nación.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    <!-- ======================================================= -->
+    <!--                   SITIOS DE INTERÉS                     -->
+    <!-- ======================================================= -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h3 class="fw-light text-secondary">Sitios de Interés</h3>
+            </div>
+            <!-- Cuadrícula de Logos -->
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3 justify-content-center px-4">
+                <div class="col">
+                    <div class="border rounded p-2 text-center h-100 d-flex align-items-center shadow-sm">
+                        <img src="img/CONACYT.png" alt="CONACYT" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="border rounded p-2 text-center h-100 d-flex align-items-center shadow-sm">
+                        <img src="img/CONRICYT.png" alt="CONRICyT" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="border rounded p-2 text-center h-100 d-flex align-items-center shadow-sm">
+                        <img src="img/INAI.png" alt="INAI" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="border rounded p-2 text-center h-100 d-flex align-items-center shadow-sm">
+                        <img src="img/PNT.png" alt="Plataforma Nacional de Transparencia" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="border rounded p-2 text-center h-100 d-flex align-items-center shadow-sm">
+                        <img src="img/contraloria.png" alt="Contralores Sociales" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="border rounded p-2 text-center h-100 d-flex align-items-center shadow-sm">
+                        <img src="img/igualdad.png" alt="Igualdad Laboral" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================================= -->
+    <!--                        FOOTER                           -->
+    <!-- ======================================================= -->
+    <footer class="bg-primary text-white pt-5 pb-3 mt-4">
+        <div class="container-fluid px-md-5">
+            <div class="row g-4">
+                
+                <!-- Columna 1: Dirección y Contacto -->
+                <div class="col-md-4">
+                    <h6 class="fw-bold mb-3">Dirección</h6>
+                    <p class="small mb-4">
+                        Calzada Dr. Víctor Bravo Ahuja Num. 561, <br>
+                        Col. Predio el Paraíso, C.P. 68350, San <br>
+                        Juan Bautista Tuxtepec,Oaxaca
+                    </p>
+                    
+                    <h6 class="fw-bold mb-3">Contacto</h6>
+                    <p class="small mb-1">Email: cyd_tuxtepec@tecnm.mx</p>
+                    <p class="small">Conmutador: 2878756191, 28752170, <br> 2878751880 o 2878751044 Ext. 114</p>
+                </div>
+
+                <!-- Columna 2: Enlaces y Visitas -->
+                <div class="col-md-4">
+                    <h6 class="fw-bold mb-3">Enlaces</h6>
+                    <ul class="list-unstyled small mb-4">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Portal de Obligaciones de Transparencia</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">INAI</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Buzón de Sugerencias</a></li>
+                    </ul>
+                    
+                    <h6 class="fw-bold mb-3">Número de visitas</h6>
+                    <p class="small">0000001</p> 
+                </div>
+
+                <!-- Columna 3: Mapa -->
+                <div class="col-md-4">
+                    <div class="ratio ratio-4x3 border rounded overflow-hidden shadow-sm">
+                        <iframe src="https://maps.google.com/maps?q=TecNM%20-%20Campus%20Tuxtepec,%20Avenida%20Dr,%20Victor%20Bravo%20Ahuja%20S/N&t=&z=15&ie=UTF8&iwloc=&output=embed" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fila Inferior -->
+            <div class="row mt-5 pt-3 border-top border-light border-opacity-25 text-center">
+                <div class="col-12">
+                    <p class="small mb-1"><a href="#" class="text-white text-decoration-none">Aviso de Privacidad</a></p>
+                    <p class="small opacity-75">Última actualización: 15/01/2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================================================= -->
+    <!--                 FOOTER GOBIERNO DE MÉXICO               -->
+    <!-- ======================================================= -->
+    <div class="bg-gobierno text-white py-5">
+        <div class="container-fluid px-md-5">
+            <div class="row">
+                
+                <!-- Columna 1: Logo -->
+                <div class="col-md-3 mb-4 mb-md-0 d-flex justify-content-center justify-content-md-start">
+                    <img src="img/logo_gob_mx.png" alt="Gobierno de México" style="height: 60px; object-fit: contain;">
+                </div>
+
+                <!-- Columna 2: Enlaces -->
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <h6 class="fw-bold mb-3">Enlaces</h6>
+                    <ul class="list-unstyled small lh-lg">
+                        <li><a href="#" class="text-white text-decoration-none">Datos abiertos de la SABG</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Marco Jurídico</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Plataforma Nacional de Transparencia</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Transparencia para el pueblo</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Alerta</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: ¿Qué es gob.mx? -->
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <h6 class="fw-bold mb-3">¿Qué es gob.mx?</h6>
+                    <p class="small">Es el portal único de trámites, información y participación ciudadana. <a href="#" class="text-white text-decoration-underline">Leer más</a></p>
+                    <ul class="list-unstyled small lh-lg mt-3">
+                        <li><a href="#" class="text-white text-decoration-none">Portal de datos abiertos</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Declaración de accesibilidad</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Términos y Condiciones</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Denuncias y Contacto -->
+                <div class="col-md-3">
+                    <a href="#" class="text-white text-decoration-underline fw-bold d-block mb-4">Denuncia contra servidores públicos</a>
+                    
+                    <h6 class="fw-bold mb-3">Síguenos en</h6>
+                    <!-- Iconos de Redes Sociales -->
+                    <div class="d-flex gap-3 mb-4 fs-5">
+                        <a href="#" class="text-white"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                    
+                    <!-- Contacto 079 -->
+                    <div class="d-flex align-items-center mt-3">
+                        <i class="fa-solid fa-certificate fs-3 me-2"></i> <!-- Simulando el ícono floral -->
+                        <span class="fs-2 fw-bold me-2">079</span>
+                        <span class="small lh-sm" style="font-size: 0.75rem;">Comunícate, estamos<br>para ayudarte</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    </main>
+
+    <!-- JS de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

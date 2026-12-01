@@ -1,0 +1,79 @@
+
+body {
+    font-family: 'Arial', sans-serif; 
+}
+
+.bg-gobierno {
+    background-color: #6a1b31; 
+}
+
+.nav-principal {
+    background-color: #1b396a; 
+}
+
+.iconos-top i {
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.accesos-rapidos a {
+    font-size: 0.85rem;
+}
+
+.nav-principal .nav-link {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.nav-principal .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1); 
+}
+
+.card .bg-primary {
+    background-color: #1b396a !important; 
+}
+
+#carruselPrincipal {
+    margin-bottom: 50px;
+}
+
+#carruselPrincipal .carousel-indicators {
+    bottom: -40px; 
+}
+
+#carruselPrincipal .carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%; 
+    background-color: #ced4da; 
+    border: none;
+    margin: 0 6px;
+    opacity: 1; 
+}
+
+#carruselPrincipal .carousel-indicators .active {
+    background-color: #1b396a; 
+}
+
+.bg-primary {
+    background-color: #1b396a !important; 
+}
+
+.text-primary {
+    color: #1b396a !important;
+}
+
+.form-control-sm {
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+}
+
+.nav-principal .dropdown-menu {
+    border-radius: 4px;
+}
+
+.nav-principal .dropdown-item:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white !important;
+}
